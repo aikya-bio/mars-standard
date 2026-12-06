@@ -66,7 +66,7 @@ Search existing issues first. In every issue, name the file and field affected a
 
 ## Reuse, licence and citation
 
-All specification artefacts in this repository (schema, data dictionary, vocabularies, crosswalks, test vectors, MCP specifications, use case library) are licensed under **[CC BY 4.0](LICENSE)** (full legal code in the `LICENSE` file). Anyone, including commercial organisations, may copy, adapt and redistribute them, provided they meet the attribution conditions below.
+All specification artefacts in this repository (schema, data dictionary, vocabularies, crosswalks, test vectors, MCP specifications, use case library) are licensed under **[CC BY 4.0](LICENSE)** (licence notice in the `LICENSE` file; full legal code at <https://creativecommons.org/licenses/by/4.0/legalcode>). Anyone, including commercial organisations, may copy, adapt and redistribute them, provided they meet the attribution conditions below.
 
 **Attribution (required for every implementation of MARS).** Any implementation, product, dataset, publication or derivative that uses MARS must:
 
